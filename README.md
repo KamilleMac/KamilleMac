@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:7c3aed,100:c084fc&height=200&section=header&text=Kamille%20Mac&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=brancafps&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Kamille Mac" />
 
 <a href="https://brancafps.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=C084FC&center=true&vCenter=true&width=640&lines=Game+Experience+Manager;Cursando+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Dev+%E2%80%A2+Streamer+%E2%80%A2+QA+UI%2FUX;S%C3%A3o+Paulo%2C+BR+%F0%9F%87%A7%F0%9F%87%B7" alt="Game Experience Manager · ADS · Dev · Streamer" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=C084FC&center=true&vCenter=true&width=640&lines=Game+Experience+Manager;Formada+em+An%C3%A1lise+e+Desenvolvimento+de+Sistemas+%F0%9F%8E%93;Dev+%E2%80%A2+Streamer+%E2%80%A2+QA+UI%2FUX;S%C3%A3o+Paulo%2C+BR+%F0%9F%87%A7%F0%9F%87%B7" alt="Game Experience Manager · ADS · Dev · Streamer" />
 </a>
 
 <br/>
@@ -21,7 +21,7 @@
 ```js
 const kamille = {
   cargo:     "Game Experience Manager",
-  estudando: "Análise e Desenvolvimento de Sistemas",
+  formação:  "Análise e Desenvolvimento de Sistemas (2026) 🎓",
   curte:     ["programação", "QA & UI/UX", "streaming", "games", "IA", "moda"],
   local:     "São Paulo, BR",
   agora:     "construindo meu site → brancafps.vercel.app",
@@ -29,7 +29,7 @@ const kamille = {
 ```
 
 - 🎮 Trabalho com **experiência de jogo** e faço live na **Twitch**
-- 🎓 Cursando **ADS**, com cursos de **User Experience** e **Prompt Engineering** concluídos
+- 🎓 **Formada em ADS** (2026), com cursos de **User Experience** e **Prompt Engineering** concluídos
 - 🧪 Gosto de **testar e polir interfaces**: código limpo, QA e UI/UX
 - 🌱 Sempre aprendendo algo novo (e de áreas bem diferentes entre si)
 
